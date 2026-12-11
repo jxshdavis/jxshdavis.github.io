@@ -1,6 +1,28 @@
 {
-  "last_updated": "2026-12-10T21:59:35Z",
+  "last_updated": "2026-12-11T22:55:40Z",
   "activities": [
+    {
+      "id": 21304869466,
+      "name": "Night run",
+      "sport_type": "Run",
+      "start_date_local": "2026-12-10T21:01:09Z",
+      "distance": 9687.2,
+      "moving_time": 3090,
+      "elapsed_time": 3098,
+      "average_heartrate": 154.6,
+      "max_heartrate": 177.0
+    },
+    {
+      "id": 21303735005,
+      "name": "Afternoon Swim",
+      "sport_type": "Swim",
+      "start_date_local": "2026-12-10T16:36:33Z",
+      "distance": 1600.2,
+      "moving_time": 1801,
+      "elapsed_time": 2473,
+      "average_heartrate": 135.4,
+      "max_heartrate": 181.0
+    },
     {
       "id": 21293846561,
       "name": "Night Rock Climb",
