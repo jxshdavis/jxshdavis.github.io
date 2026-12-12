@@ -1,6 +1,17 @@
 {
-  "last_updated": "2026-12-11T22:55:40Z",
+  "last_updated": "2026-12-12T21:37:38Z",
   "activities": [
+    {
+      "id": 21315250858,
+      "name": "Evening Rock Climb",
+      "sport_type": "RockClimbing",
+      "start_date_local": "2026-12-11T19:33:21Z",
+      "distance": 0.0,
+      "moving_time": 4710,
+      "elapsed_time": 4710,
+      "average_heartrate": 96.9,
+      "max_heartrate": 135.0
+    },
     {
       "id": 21304869466,
       "name": "Night run",
