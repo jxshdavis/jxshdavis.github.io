@@ -1,6 +1,17 @@
 {
-  "last_updated": "2026-12-12T21:37:38Z",
+  "last_updated": "2026-12-13T20:57:28Z",
   "activities": [
+    {
+      "id": 21325963332,
+      "name": "Afternoon Ride",
+      "sport_type": "Ride",
+      "start_date_local": "2026-12-12T14:50:14Z",
+      "distance": 52862.8,
+      "moving_time": 6943,
+      "elapsed_time": 6943,
+      "average_heartrate": 155.6,
+      "max_heartrate": 176.0
+    },
     {
       "id": 21315250858,
       "name": "Evening Rock Climb",
