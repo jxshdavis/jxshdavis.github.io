@@ -1,6 +1,28 @@
 {
-  "last_updated": "2026-12-15T00:38:57Z",
+  "last_updated": "2026-12-16T01:56:54Z",
   "activities": [
+    {
+      "id": 21349875132,
+      "name": "Evening Rock Climb",
+      "sport_type": "RockClimbing",
+      "start_date_local": "2026-12-14T20:14:00Z",
+      "distance": 0.0,
+      "moving_time": 2835,
+      "elapsed_time": 2835,
+      "average_heartrate": 94.7,
+      "max_heartrate": 140.0
+    },
+    {
+      "id": 21349044068,
+      "name": "Thinking about shapes and vectors",
+      "sport_type": "Run",
+      "start_date_local": "2026-12-14T15:59:44Z",
+      "distance": 11277.5,
+      "moving_time": 3495,
+      "elapsed_time": 3502,
+      "average_heartrate": 158.7,
+      "max_heartrate": 179.0
+    },
     {
       "id": 21325963332,
       "name": "Afternoon Ride",
