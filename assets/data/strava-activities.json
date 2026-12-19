@@ -1,6 +1,28 @@
 {
-  "last_updated": "2026-12-17T12:26:40Z",
+  "last_updated": "2026-12-19T11:31:56Z",
   "activities": [
+    {
+      "id": 21393931044,
+      "name": "Afternoon Rock Climb",
+      "sport_type": "RockClimbing",
+      "start_date_local": "2026-12-18T17:00:31Z",
+      "distance": 0.0,
+      "moving_time": 3970,
+      "elapsed_time": 3970,
+      "average_heartrate": 85.9,
+      "max_heartrate": 129.0
+    },
+    {
+      "id": 21383690998,
+      "name": "Afternoon Ride",
+      "sport_type": "Ride",
+      "start_date_local": "2026-12-17T15:12:55Z",
+      "distance": 54896.5,
+      "moving_time": 7529,
+      "elapsed_time": 8231,
+      "average_heartrate": 137.0,
+      "max_heartrate": 167.0
+    },
     {
       "id": 21374896076,
       "name": "Night Run",
