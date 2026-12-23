@@ -1,6 +1,17 @@
 {
-  "last_updated": "2026-12-22T13:32:12Z",
+  "last_updated": "2026-12-23T13:09:51Z",
   "activities": [
+    {
+      "id": 21439858846,
+      "name": "Night Walk",
+      "sport_type": "Walk",
+      "start_date_local": "2026-12-22T22:37:58Z",
+      "distance": 2593.2,
+      "moving_time": 1647,
+      "elapsed_time": 1647,
+      "average_heartrate": 97.1,
+      "max_heartrate": 124.0
+    },
     {
       "id": 21426857609,
       "name": "Afternoon Rock Climb",
