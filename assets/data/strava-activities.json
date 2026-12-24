@@ -1,6 +1,17 @@
 {
-  "last_updated": "2026-12-23T13:09:51Z",
+  "last_updated": "2026-12-24T13:18:33Z",
   "activities": [
+    {
+      "id": 21448655063,
+      "name": "Morning Ride",
+      "sport_type": "Ride",
+      "start_date_local": "2026-12-23T09:11:57Z",
+      "distance": 86891.9,
+      "moving_time": 12961,
+      "elapsed_time": 21055,
+      "average_heartrate": 146.4,
+      "max_heartrate": 179.0
+    },
     {
       "id": 21439858846,
       "name": "Night Walk",
