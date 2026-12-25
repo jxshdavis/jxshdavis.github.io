@@ -1,6 +1,17 @@
 {
-  "last_updated": "2026-12-24T13:18:33Z",
+  "last_updated": "2026-12-25T13:06:40Z",
   "activities": [
+    {
+      "id": 21459150717,
+      "name": "Afternoon Ride with nico",
+      "sport_type": "Ride",
+      "start_date_local": "2026-12-24T14:09:13Z",
+      "distance": 19334.4,
+      "moving_time": 2903,
+      "elapsed_time": 3045,
+      "average_heartrate": 141.2,
+      "max_heartrate": 189.0
+    },
     {
       "id": 21448655063,
       "name": "Morning Ride",
