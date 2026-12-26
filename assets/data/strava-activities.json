@@ -1,6 +1,17 @@
 {
-  "last_updated": "2026-12-25T13:06:40Z",
+  "last_updated": "2026-12-26T12:30:12Z",
   "activities": [
+    {
+      "id": 21466892399,
+      "name": "Morning Hike",
+      "sport_type": "Hike",
+      "start_date_local": "2026-12-25T10:24:35Z",
+      "distance": 6720.0,
+      "moving_time": 4868,
+      "elapsed_time": 4985,
+      "average_heartrate": 92.5,
+      "max_heartrate": 137.0
+    },
     {
       "id": 21459150717,
       "name": "Afternoon Ride with nico",
