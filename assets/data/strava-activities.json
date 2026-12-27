@@ -1,6 +1,17 @@
 {
-  "last_updated": "2026-12-26T12:30:12Z",
+  "last_updated": "2026-12-27T12:43:46Z",
   "activities": [
+    {
+      "id": 21479365030,
+      "name": "Berkeley Path Exploration",
+      "sport_type": "Hike",
+      "start_date_local": "2026-12-26T14:46:09Z",
+      "distance": 4683.3,
+      "moving_time": 4705,
+      "elapsed_time": 5130,
+      "average_heartrate": 95.7,
+      "max_heartrate": 125.0
+    },
     {
       "id": 21466892399,
       "name": "Morning Hike",
