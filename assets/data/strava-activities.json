@@ -1,6 +1,17 @@
 {
-  "last_updated": "2026-12-27T12:43:46Z",
+  "last_updated": "2026-12-28T15:40:06Z",
   "activities": [
+    {
+      "id": 21491256226,
+      "name": "Afternoon Ride",
+      "sport_type": "Ride",
+      "start_date_local": "2026-12-27T13:53:28Z",
+      "distance": 26526.1,
+      "moving_time": 3782,
+      "elapsed_time": 3782,
+      "average_heartrate": 151.5,
+      "max_heartrate": 177.0
+    },
     {
       "id": 21479365030,
       "name": "Berkeley Path Exploration",
