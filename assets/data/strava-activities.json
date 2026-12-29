@@ -1,6 +1,17 @@
 {
-  "last_updated": "2026-12-28T15:40:06Z",
+  "last_updated": "2026-12-29T14:37:11Z",
   "activities": [
+    {
+      "id": 21503505359,
+      "name": "Afternoon Run",
+      "sport_type": "Run",
+      "start_date_local": "2026-12-28T15:23:49Z",
+      "distance": 8211.4,
+      "moving_time": 2856,
+      "elapsed_time": 2867,
+      "average_heartrate": 141.2,
+      "max_heartrate": 177.0
+    },
     {
       "id": 21491256226,
       "name": "Afternoon Ride",
