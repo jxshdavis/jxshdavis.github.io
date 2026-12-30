@@ -1,6 +1,17 @@
 {
-  "last_updated": "2026-12-29T14:37:11Z",
+  "last_updated": "2026-12-30T13:43:43Z",
   "activities": [
+    {
+      "id": 21516306438,
+      "name": "Afternoon Rock Climb",
+      "sport_type": "RockClimbing",
+      "start_date_local": "2026-12-29T14:41:28Z",
+      "distance": 0.0,
+      "moving_time": 4058,
+      "elapsed_time": 4058,
+      "average_heartrate": 96.1,
+      "max_heartrate": 136.0
+    },
     {
       "id": 21503505359,
       "name": "Afternoon Run",
