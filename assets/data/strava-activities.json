@@ -1,6 +1,26 @@
 {
-  "last_updated": "2026-12-31T13:56:46Z",
+  "last_updated": "2027-01-01T14:33:24Z",
   "activities": [
+    {
+      "id": 21540692061,
+      "name": "Afternoon Run",
+      "sport_type": "Run",
+      "start_date_local": "2026-12-31T17:17:56Z",
+      "distance": 3023.1,
+      "moving_time": 1144,
+      "elapsed_time": 1184,
+      "average_heartrate": 135.2,
+      "max_heartrate": 161.0
+    },
+    {
+      "id": 21540552975,
+      "name": "Afternoon Ride",
+      "sport_type": "Ride",
+      "start_date_local": "2026-12-31T16:22:11Z",
+      "distance": 24271.6,
+      "moving_time": 2985,
+      "elapsed_time": 2985
+    },
     {
       "id": 21526689078,
       "name": "Lunch Swim",
