@@ -14,7 +14,7 @@ The Statistical ML Almanac is where my more technical writing lives: synthesized
 
 Right now there are three shelves:
 
-**STAT 241A: Theoretical Statistics** — write-ups of Jason Lee's Fall 2026 lectures, one post per lecture, titled by main idea rather than date. Start with [Learning as Optimization: the Excess Risk Decomposition]({{ site.baseurl }}/machine-learning-almanac/stat241a/learning-as-optimization), which frames everything the course is about.
+**STAT 241A: Theoretical Statistics** — write-ups of Jason Lee's Fall 2026 lectures, one post per lecture, titled by main idea rather than date. Start with [Rademacher Complexity Bounds for Concrete Models and Losses]({{ site.baseurl }}/machine-learning-almanac/stat241a/rademacher-complexity-bounds).
 
 **STAT 210B: Results Toolbox** — individual results from Nikita Zhivotovskiy's STAT 210B, stated the way they appear in my notes, each with the one proof step worth remembering. These exist to be linked from other posts: when a 241A page says "by Bernstein," the toolbox has [the exact statement being invoked]({{ site.baseurl }}/machine-learning-almanac/stat210b/bernstein).
 

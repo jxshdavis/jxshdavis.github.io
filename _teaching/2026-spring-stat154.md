@@ -1,5 +1,5 @@
 ---
-title: "Graduate Student Instructor (STAT 154/254)"
+title: "Graduate Student Instructor (STAT 154/254), Spring 2026"
 collection: teaching
 type: "Undergraduate/Graduate course"
 permalink: /teaching/2026-spring-stat154

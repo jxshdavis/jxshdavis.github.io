@@ -77,4 +77,4 @@ $$
 ## Where it's used
 
 - The heart of the Rademacher generalization bound (Ma Thm. 4.18) — step 2 of the four-move proof recorded in the [Rademacher complexity notes]({{ site.baseurl }}/machine-learning-almanac/stat241a/rademacher-complexity-bounds); [McDiarmid]({{ site.baseurl }}/machine-learning-almanac/stat210b/mcdiarmid) supplies the high-probability packaging on either side of it.
-- Term (1) of the excess risk decomposition in the [STAT 241A day-1 notes]({{ site.baseurl }}/machine-learning-almanac/stat241a/learning-as-optimization) is bounded by the uniform generalization error, and symmetrization is the first tool applied to it.
+- Term (1) of the excess risk decomposition in the STAT 241A day-1 notes is bounded by the uniform generalization error, and symmetrization is the first tool applied to it.
